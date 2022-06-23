@@ -19,7 +19,7 @@ Kinsey PIP v16 p503 (2008) also has different gamma term -> Bhattacharya, Varshi
 Perl et al (2016) show great data to 400°C for n=1 & n=2
 * J0n ~ (ni(T)^2)^(1/n) ~ [T^3 exp(-Eg/nkT)]^(1/n)	for n=1 and n=2
 
-## What does PVcircuit do?
+### What does PVcircuit do?
 We scale with Jdb(T)^(1/m) but what about (Eg/kT + 1)^2 term in Jdb?
 * J0n ~ (Jdb(T))^(1/n) ~ [T^3 exp(-Eg/nkT)]^(1/n)	for all n
 
